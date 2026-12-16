@@ -1,0 +1,8 @@
+@use 'sass:color';
+:root { --ink:#1f2926; --muted:#68736d; --green:#235744; --green-dark:#163e31; --lime:#c5d9a6; --paper:#f7f6f2; --white:#fff; --line:#dedfd8; --serif:Georgia,'Times New Roman',serif; --sans:'DM Sans',Arial,sans-serif; --display:'Manrope','DM Sans',sans-serif; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:90px; }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:var(--sans); -webkit-font-smoothing:antialiased; }
+button,input,select,textarea { font:inherit; }
+a { color:inherit; text-decoration:none; }
+::selection { background:#c5d9a6; color:#1f2926; }
